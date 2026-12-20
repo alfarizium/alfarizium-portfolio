@@ -154,8 +154,21 @@
             border-bottom: 1px solid var(--border-color);
         }
 
-        nav a {
-            margin-right: 15px;
+        nav {
+            display: flex;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 8px 15px;
+        }
+
+        .nav-direct {
+            margin-left: auto;
+            display: inline-flex;
+            align-items: center;
+            gap: 15px;
+            padding-left: 15px;
+            border-left: 1px solid var(--muted-text);
+            line-height: 1.2;
         }
 
         .nav-link-contact {
@@ -548,9 +561,12 @@
         <p class="tagline">Mechanical, computerized.</p>
         <nav aria-label="Primary">
             <a href="#about">About</a>
-            <a href="#engineering">Engineering</a>
+            <a href="#projects">Projects</a>
             <a href="#sides">Sides</a>
             <a href="#contact" class="nav-link-contact">Contact</a>
+            <span class="nav-direct">
+                <a href="https://gitracker-gamma.vercel.app/" target="_blank" rel="noopener noreferrer">Gitracker</a>
+            </span>
         </nav>
     </header>
 
@@ -575,8 +591,8 @@
             </p>
         </section>
 
-        <section id="engineering">
-            <h2>Engineering Projects</h2>
+        <section id="projects">
+            <h2>Projects</h2>
             <ul>
                 <li class="project-item">
                     <div class="project-header">
@@ -645,7 +661,7 @@
         </section>
 
         <section id="sides">
-            <h2>Side Projects</h2>
+            <h2>Sides</h2>
             <ul>
                 <li class="project-item">
                     <div class="project-header">
